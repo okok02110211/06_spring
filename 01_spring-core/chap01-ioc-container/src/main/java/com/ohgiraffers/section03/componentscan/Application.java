@@ -6,6 +6,10 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class Application {
     public static void main(String[] args) {
         ApplicationContext applicationContext
-                = new AnnotationConfigApplicationContext();
+                = new AnnotationConfigApplicationContext(ConfigurationContext.class);
+
+        /* 해당 IoC Container에 등록 된 bean을 모두 출력 */
+        String[] beanNames = applicationContext.getBeanDefinitionNames();
+        for(String beanName : beanNames) System.out.println("beanName : " + beanName);
     }
 }
