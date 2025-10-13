@@ -26,7 +26,7 @@ public class Application {
         cart2.addItem(water);
         /* 붕어빵과 딸기우유와 지리산암반수가 담겨있다. */
         System.out.println("cart2에 담긴 내용 : " + cart2.getItem());
-        /* 두 카드의 hashcode를 출력해보면 동일한 것을 볼 수 있다. */
+        /* 두 카트의 hashcode를 출력해보면 동일한 것을 볼 수 있다. */
         System.out.println("cart1의 hashcode : " + cart1.hashCode());
         System.out.println("cart2의 hashcode : " + cart2.hashCode());
 
