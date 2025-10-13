@@ -5,13 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1c732066-518b-4e68-b8ed-c7f006449755" name="변경" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/autowired/subsection02/constructor/Application.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/autowired/subsection02/constructor/BookService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/autowired/subsection03/setter/Application.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/autowired/subsection03/setter/BookService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section02/annotation/common/Charmander.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section02/annotation/common/Pikachu.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section02/annotation/common/Pokemon.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section02/annotation/common/Squirtle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section02/annotation/subsection01/primary/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section02/annotation/subsection01/primary/PokemonService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section02/annotation/subsection02/qualifier/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section02/annotation/subsection02/qualifier/PokemonService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/autowired/subsection01/field/Application.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/autowired/subsection01/field/Application.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/autowired/subsection01/field/BookService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/autowired/subsection01/field/BookService.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,6 +28,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
@@ -48,12 +51,14 @@
     "Gradle.chap03-di-annotation [:com.ohgiraffers.section01.autowired.subsection01.field.Application.main()].executor": "Run",
     "Gradle.chap03-di-annotation [:com.ohgiraffers.section01.autowired.subsection02.constructor.Application.main()].executor": "Run",
     "Gradle.chap03-di-annotation [:com.ohgiraffers.section01.autowired.subsection03.setter.Application.main()].executor": "Run",
+    "Gradle.chap03-di-annotation [:com.ohgiraffers.section02.annotation.subsection01.primary.Application.main()].executor": "Run",
+    "Gradle.chap03-di-annotation [:com.ohgiraffers.section02.annotation.subsection02.qualifier.Application.main()].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/lecture/06_spring/01_spring-core/chap03-di-annotation/src/main/java/com/ohgiraffers/section01/autowired/subsection03/setter",
+    "last_opened_file_path": "C:/lecture/06_spring/01_spring-core/chap03-di-annotation/src/main/java/com/ohgiraffers/section02/annotation/subsection02/qualifier",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -64,11 +69,12 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\lecture\06_spring\01_spring-core\chap03-di-annotation\src\main\java\com\ohgiraffers\section02\annotation\subsection02\qualifier" />
       <recent name="C:\lecture\06_spring\01_spring-core\chap03-di-annotation\src\main\java\com\ohgiraffers\section01\autowired\subsection03\setter" />
       <recent name="C:\lecture\06_spring\01_spring-core\chap03-di-annotation\src\main\java\com\ohgiraffers\section01\autowired\subsection02\constructor" />
     </key>
   </component>
-  <component name="RunManager" selected="애플리케이션.com.ohgiraffers.section01.autowired.subsection03.setter.Application">
+  <component name="RunManager" selected="애플리케이션.com.ohgiraffers.section02.annotation.subsection02.qualifier.Application">
     <configuration name="Application" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.ohgiraffers.section01.autowired.subsection01.field.Application" />
       <module name="chap03-di-annotation.main" />
@@ -108,8 +114,36 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="com.ohgiraffers.section02.annotation.subsection01.primary.Application" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.ohgiraffers.section02.annotation.subsection01.primary.Application" />
+      <module name="chap03-di-annotation.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.ohgiraffers.section02.annotation.subsection01.primary.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="com.ohgiraffers.section02.annotation.subsection02.qualifier.Application" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.ohgiraffers.section02.annotation.subsection02.qualifier.Application" />
+      <module name="chap03-di-annotation.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.ohgiraffers.section02.annotation.subsection02.qualifier.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="애플리케이션.com.ohgiraffers.section02.annotation.subsection02.qualifier.Application" />
+        <item itemvalue="애플리케이션.com.ohgiraffers.section02.annotation.subsection01.primary.Application" />
         <item itemvalue="애플리케이션.com.ohgiraffers.section01.autowired.subsection03.setter.Application" />
         <item itemvalue="애플리케이션.com.ohgiraffers.section01.autowired.subsection02.constructor.Application" />
         <item itemvalue="애플리케이션.Application" />
@@ -131,7 +165,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1760321078027</updated>
-      <workItem from="1760321079154" duration="2733000" />
+      <workItem from="1760321079154" duration="4722000" />
     </task>
     <servers />
   </component>
