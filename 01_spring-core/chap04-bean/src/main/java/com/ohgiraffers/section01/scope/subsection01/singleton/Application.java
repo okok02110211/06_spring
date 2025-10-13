@@ -15,6 +15,9 @@ public class Application {
         Product carpBread = context.getBean("carpBread", Bread.class);
         Product milk = context.getBean("milk", Beverage.class);
         Product water = context.getBean("water", Beverage.class);
+
+        System.out.println("쇼핑 카트 객체 꺼내기 전");
+        
         /* 첫 번째 손님이 쇼핑 카트를 꺼낸다. */
         ShoppingCart cart1 = context.getBean("cart", ShoppingCart.class);
         cart1.addItem(carpBread);

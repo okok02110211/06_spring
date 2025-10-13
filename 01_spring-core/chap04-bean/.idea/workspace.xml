@@ -5,10 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="85e1fd85-f031-4d9f-a4fb-4796f6d4aec5" name="변경" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/scope/subsection02/prototype/Application.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/scope/subsection02/prototype/ContextConfiguration.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/scope/subsection01/singleton/Application.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/scope/subsection01/singleton/Application.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/scope/subsection01/singleton/ContextConfiguration.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section01/scope/subsection01/singleton/ContextConfiguration.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -63,7 +62,7 @@
       <recent name="C:\lecture\06_spring\01_spring-core\chap04-bean\src\main\java\com\ohgiraffers\section01\scope\subsection02\prototype" />
     </key>
   </component>
-  <component name="RunManager" selected="애플리케이션.com.ohgiraffers.section01.scope.subsection02.prototype.Application">
+  <component name="RunManager" selected="애플리케이션.Application">
     <configuration name="Application" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.ohgiraffers.section01.scope.subsection01.singleton.Application" />
       <module name="chap04-bean.main" />
@@ -112,7 +111,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1760332156187</updated>
-      <workItem from="1760332157516" duration="974000" />
+      <workItem from="1760332157516" duration="1562000" />
     </task>
     <servers />
   </component>
