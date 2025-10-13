@@ -13,5 +13,9 @@ public class Application {
         BookService bookService = applicationContext.getBean("bookServiceField", BookService.class);
         System.out.println(bookService.searchBookBySequence(1));
         System.out.println(bookService.selectAllBooks());
+
+        /* 만약 IoC Container 없이 동작하려면? */
+        BookService bookService2 = new BookService();
+        System.out.println(bookService2.selectAllBooks());
     }
 }

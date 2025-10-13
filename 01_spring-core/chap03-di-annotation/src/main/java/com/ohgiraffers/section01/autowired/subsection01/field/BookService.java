@@ -1,6 +1,7 @@
 package com.ohgiraffers.section01.autowired.subsection01.field;
 
 import com.ohgiraffers.section01.autowired.common.BookDAO;
+import com.ohgiraffers.section01.autowired.common.BookDAOImpl;
 import com.ohgiraffers.section01.autowired.common.BookDTO;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -13,7 +14,7 @@ public class BookService {
 
     /* BookDAO 타입의 bean 객체를 이 프로퍼티에 자동으로 추가한다. */
     @Autowired  // 필드 주입
-    private BookDAO bookDAO;
+    private /* final */ BookDAO bookDAO;
 
     public List<BookDTO> selectAllBooks() {
         return bookDAO.selectBookList();
