@@ -5,10 +5,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="85e1fd85-f031-4d9f-a4fb-4796f6d4aec5" name="변경" comment="">
-      <change afterPath="$PROJECT_DIR$/../chap05-aop/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../chap05-aop/.idea/gradle.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../chap05-aop/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../chap05-aop/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -58,7 +54,7 @@
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/lecture/06_spring/01_spring-core/chap04-bean/src/main/resources/section03/properties/subsection02/i18n",
+    "last_opened_file_path": "C:/lecture/06_spring/01_spring-core/chap04-bean",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -77,7 +73,7 @@
       <recent name="C:\lecture\06_spring\01_spring-core\chap04-bean\src\main\java\com\ohgiraffers\section01\scope\subsection02\prototype" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="애플리케이션.Application">
     <configuration name="Application" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.ohgiraffers.section01.scope.subsection01.singleton.Application" />
       <module name="chap04-bean.main" />
@@ -172,6 +168,7 @@
       <workItem from="1760341385502" duration="29000" />
       <workItem from="1760399512812" duration="2967000" />
       <workItem from="1760402688327" duration="2685000" />
+      <workItem from="1760407344010" duration="236000" />
     </task>
     <servers />
   </component>
