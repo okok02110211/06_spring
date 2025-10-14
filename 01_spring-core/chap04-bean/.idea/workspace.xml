@@ -5,10 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="85e1fd85-f031-4d9f-a4fb-4796f6d4aec5" name="변경" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section03/properties/subsection02/i18n/Application.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section03/properties/subsection02/i18n/ContextConfiguration.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/section03/properties/subsection02/i18n/message_en_US.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/section03/properties/subsection02/i18n/message_ko_KR.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chap05-aop/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chap05-aop/.idea/gradle.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chap05-aop/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../chap05-aop/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -171,7 +171,7 @@
       <workItem from="1760332157516" duration="1877000" />
       <workItem from="1760341385502" duration="29000" />
       <workItem from="1760399512812" duration="2967000" />
-      <workItem from="1760402688327" duration="1912000" />
+      <workItem from="1760402688327" duration="2685000" />
     </task>
     <servers />
   </component>
