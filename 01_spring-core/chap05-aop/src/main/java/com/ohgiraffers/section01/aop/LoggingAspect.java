@@ -1,10 +1,10 @@
 package com.ohgiraffers.section01.aop;
 
 import org.aspectj.lang.JoinPoint;
-import org.aspectj.lang.annotation.Aspect;
-import org.aspectj.lang.annotation.Before;
-import org.aspectj.lang.annotation.Pointcut;
+import org.aspectj.lang.annotation.*;
 import org.springframework.stereotype.Component;
+
+import java.util.Map;
 
 @Component
 @Aspect // Aspect(분리 된 횡단 관심사) : Point-cut(삽입 시점) + Advice(부가 코드)
@@ -26,4 +26,42 @@ public class LoggingAspect {
             + joinPoint.getArgs()[0]);
         }
     }
+
+    // After : 핵심 기능 수행 후 -> 정상 수행 or 오류 발생 모두 수행
+    @After("logPointCut()") // 같은 클래스인 경우 클래스명 생략 가능, 다른 패키지인 경우 패키지 명까지 기술
+    public void logAfter(JoinPoint joinPoint) {
+        // JoinPoint : 포인트 컷으로 패치한 실행 시점으로 메소드명, 인수 값 등의 정보에 접근 가능
+        System.out.println("after joinPoint.getTarget() : " + joinPoint.getTarget());
+        System.out.println("after joinPoint.getSignature() : " + joinPoint.getSignature());
+        if(joinPoint.getArgs().length > 0) {
+            System.out.println("after joinPoint.getArgs()[0] : "
+                    + joinPoint.getArgs()[0]);
+        }
+    }
+
+    // AfterReturning : 메소드 정상 수행 후 반환할 경우
+    @AfterReturning(pointcut = "logPointCut()", returning = "result")
+    public void logAfterReturn(JoinPoint joinPoint, Object result) {
+        System.out.println("after returning result : " + result);
+        if(result instanceof Map) {
+            ((Map<Long, MemberDTO>)result).put(100L, new MemberDTO(100L, "반환값"));
+        }
+    }
+
+    // AfterThrowing : exception 발생 후 동작
+    @AfterThrowing(pointcut = "logPointCut()", throwing = "exception")
+    public void logAfterReturn(JoinPoint joinPoint, Exception exception) {
+        System.out.println("after throwing exception : " + exception);
+    }
+
+
+
+
+
+
+
+
+
+
+
 }

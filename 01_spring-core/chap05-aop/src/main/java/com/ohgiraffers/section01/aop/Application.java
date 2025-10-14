@@ -11,6 +11,6 @@ public class Application {
         System.out.println("=============== selectMembers ===============");
         System.out.println(memberService.selectMembers());
         System.out.println("=============== selectMember ===============");
-        System.out.println(memberService.selectMember(2L));
+        System.out.println(memberService.selectMember(3L));
     }
 }
