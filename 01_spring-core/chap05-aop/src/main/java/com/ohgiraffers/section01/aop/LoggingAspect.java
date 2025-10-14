@@ -1,6 +1,7 @@
 package com.ohgiraffers.section01.aop;
 
 import org.aspectj.lang.JoinPoint;
+import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.*;
 import org.springframework.stereotype.Component;
 
@@ -54,7 +55,18 @@ public class LoggingAspect {
         System.out.println("after throwing exception : " + exception);
     }
 
+    // Around : 핵심 기능의 시작과 끝을 감싸고 동작
+    @Around("logPointCut()")
+    public Object logAround(ProceedingJoinPoint joinPoint) throws Throwable {
+        System.out.println("around before : " + joinPoint.getSignature());
 
+        Object result = joinPoint.proceed();    // 원본 조인 포인트를 실행하는 코드
+
+        System.out.println("around after : " + joinPoint.getSignature());
+
+        return result;
+
+    }
 
 
 
