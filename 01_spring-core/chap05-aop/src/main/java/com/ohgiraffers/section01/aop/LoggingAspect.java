@@ -50,7 +50,7 @@ public class LoggingAspect {
 
     // AfterThrowing : exception 발생 후 동작
     @AfterThrowing(pointcut = "logPointCut()", throwing = "exception")
-    public void logAfterReturn(JoinPoint joinPoint, Exception exception) {
+    public void logAfterThrowing(JoinPoint joinPoint, Exception exception) {
         System.out.println("after throwing exception : " + exception);
     }
 
