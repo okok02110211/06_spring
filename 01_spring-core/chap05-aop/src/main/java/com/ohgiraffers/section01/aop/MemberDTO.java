@@ -1,4 +1,4 @@
-package com.ohgiraffer.section01.aop;
+package com.ohgiraffers.section01.aop;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
