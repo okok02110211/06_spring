@@ -5,10 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="85e1fd85-f031-4d9f-a4fb-4796f6d4aec5" name="변경" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section03/properties/subsection01/properties/Application.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section03/properties/subsection01/properties/ContextConfiguration.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/section03/properties/subsection01/properties/product-info.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section03/properties/subsection02/i18n/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/ohgiraffers/section03/properties/subsection02/i18n/ContextConfiguration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/section03/properties/subsection02/i18n/message_en_US.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/section03/properties/subsection02/i18n/message_ko_KR.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -44,38 +44,40 @@
   <component name="ProjectViewState">
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Gradle.chap04-bean [:com.ohgiraffers.section01.scope.subsection01.singleton.Application.main()].executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.chap04-bean [:com.ohgiraffers.section01.scope.subsection02.prototype.Application.main()].executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.chap04-bean [:com.ohgiraffers.section02.initdestroy.subsection01.java.Application.main()].executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.chap04-bean [:com.ohgiraffers.section02.initdestroy.subsection02.annotation.Application.main()].executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.chap04-bean [:com.ohgiraffers.section03.properties.subsection01.properties.Application.main()].executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/lecture/06_spring/01_spring-core/chap04-bean/src/main/java/com/ohgiraffers/section03/properties/subsection01/properties&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;File.Encoding&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.chap04-bean [:com.ohgiraffers.section01.scope.subsection01.singleton.Application.main()].executor": "Run",
+    "Gradle.chap04-bean [:com.ohgiraffers.section01.scope.subsection02.prototype.Application.main()].executor": "Run",
+    "Gradle.chap04-bean [:com.ohgiraffers.section02.initdestroy.subsection01.java.Application.main()].executor": "Run",
+    "Gradle.chap04-bean [:com.ohgiraffers.section02.initdestroy.subsection02.annotation.Application.main()].executor": "Run",
+    "Gradle.chap04-bean [:com.ohgiraffers.section03.properties.subsection01.properties.Application.main()].executor": "Run",
+    "Gradle.chap04-bean [:com.ohgiraffers.section03.properties.subsection02.i18n.Application.main()].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/lecture/06_spring/01_spring-core/chap04-bean/src/main/resources/section03/properties/subsection02/i18n",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "File.Encoding",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\lecture\06_spring\01_spring-core\chap04-bean\src\main\resources\section03\properties\subsection02\i18n" />
       <recent name="C:\lecture\06_spring\01_spring-core\chap04-bean\src\main\java\com\ohgiraffers\section03\properties\subsection01\properties" />
       <recent name="C:\lecture\06_spring\01_spring-core\chap04-bean\src\main\java\com\ohgiraffers\section02\initdestroy\subsection02\annotation" />
       <recent name="C:\lecture\06_spring\01_spring-core\chap04-bean\src\main\java\com\ohgiraffers\section02\initdestroy\subsection01\java" />
       <recent name="C:\lecture\06_spring\01_spring-core\chap04-bean\src\main\java\com\ohgiraffers\section01\scope\subsection02\prototype" />
     </key>
   </component>
-  <component name="RunManager" selected="애플리케이션.com.ohgiraffers.section03.properties.subsection01.properties.Application">
+  <component name="RunManager">
     <configuration name="Application" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.ohgiraffers.section01.scope.subsection01.singleton.Application" />
       <module name="chap04-bean.main" />
@@ -169,7 +171,7 @@
       <workItem from="1760332157516" duration="1877000" />
       <workItem from="1760341385502" duration="29000" />
       <workItem from="1760399512812" duration="2967000" />
-      <workItem from="1760402688327" duration="107000" />
+      <workItem from="1760402688327" duration="1912000" />
     </task>
     <servers />
   </component>
