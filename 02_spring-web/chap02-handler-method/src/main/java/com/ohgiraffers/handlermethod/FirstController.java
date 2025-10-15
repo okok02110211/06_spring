@@ -1,13 +1,16 @@
 package com.ohgiraffers.handlermethod;
 
 import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpSession;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.bind.support.SessionStatus;
 import org.springframework.web.context.request.WebRequest;
 
 @Controller
 @RequestMapping("/first/*")
+@SessionAttributes({"id", "key"})
 public class FirstController {
 
     /* 핸들러 메소드의 반환 값이 void인 경우 요청 주소가 곧 view name 이 된다. */
@@ -67,11 +70,31 @@ public class FirstController {
     @GetMapping("/login")
     public void login() {}
 
+    /* 4. @SessionAttribute
+    * HttpSession을 전달 받는 것도 가능하지만 Servlet 종속적이므로 Spring에서 제공하는
+    * 기능을 사용할 것을 권장한다. 클래스 레벨에 @SessionAttribute("key")와 같이 지정하면
+    * Model에 해당 key가 추가 될 때 Session에도 자동으로 등록 된다. */
+    @PostMapping("/login")
+    public String loginTest(String id, String pwd, Model model) {
+        model.addAttribute("id", id);
+        model.addAttribute("pwd", pwd);
+        return "first/loginResult";
+    }
 
+    /* @SessionAttribute 만료
+    * SessionStatus 라는 세션의 상태를 관리하는 객체의 setComplete 메소드로 세션을 만료
+    * HttpSession 의 invalidate 메소드는 호출해도 세션 값이 만료되지 않는다. */
+    @GetMapping("/logout1")
+    public String logout(HttpSession httpSession) {
+        httpSession.invalidate();
+        return "first/loginResult";
+    }
 
-
-
-
+    @GetMapping("/logout2")
+    public String logout(SessionStatus sessionStatus) {
+        sessionStatus.setComplete();
+        return "first/loginResult";
+    }
 
 
 
