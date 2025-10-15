@@ -52,9 +52,12 @@ public class FirstController {
     @GetMapping("/search")
     public void search() {}
 
-    /* 3. @ModelAttribute */
+    /* 3. @ModelAttribute
+    * 어노테이션을 생략하고 작성할 수도 있으나 name 설정을 할 경우 어노테이션이 필요하다.
+    * 작성 된 name 속성을 통해 view에서 해당 데이터를 사용할 수 있다.
+    * */
     @PostMapping("/search")
-    public String searchMenu(@ModelAttribute MenuDTO menuDTO) {
+    public String searchMenu(@ModelAttribute("menu") MenuDTO menuDTO) {
         System.out.println(menuDTO.getName());
         System.out.println(menuDTO.getPrice());
         System.out.println(menuDTO.getCategoryCode());
