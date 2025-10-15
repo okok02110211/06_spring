@@ -24,11 +24,16 @@ public class FirstController {
         String name = request.getParameter("name");
         int price = Integer.parseInt(request.getParameter("price"));
         int categoryCode = Integer.parseInt(request.getParameter("categoryCode"));
-        String message = name + "를 신규 메뉴 목룍의 " + categoryCode + "번 카테고리에 " +
+        String message = name + "를 신규 메뉴 목록의 " + categoryCode + "번 카테고리에 " +
                 price + "원으로 등록했습니다.";
         model.addAttribute("message", message);
         return "first/messagePrinter";
     }
+
+    @GetMapping("/modify")
+    public void modify() {}
+
+
 
 
 }
