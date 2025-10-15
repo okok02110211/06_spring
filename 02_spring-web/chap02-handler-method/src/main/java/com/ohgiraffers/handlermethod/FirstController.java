@@ -1,6 +1,5 @@
 package com.ohgiraffers.handlermethod;
 
-import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpSession;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
@@ -96,6 +95,19 @@ public class FirstController {
         return "first/loginResult";
     }
 
+    @GetMapping("/body")
+    public void body(){}
 
+    /* 5. @RequestBody */
+    @PostMapping("/body")
+    public void requestBody(
+            @RequestBody String body,
+            @RequestHeader("content-type") String contentType,
+            @CookieValue("JSESSIONID") String sessionId
+    ) {
+        System.out.println(body);
+        System.out.println(contentType);
+        System.out.println(sessionId);
+    }
 
 }
