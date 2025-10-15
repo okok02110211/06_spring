@@ -6,6 +6,7 @@ import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.context.request.WebRequest;
 
 @Controller
@@ -33,7 +34,24 @@ public class FirstController {
     @GetMapping("/modify")
     public void modify() {}
 
+    /* 2. @RequestParam
+    * 요청 파라미터를 매핑하여 핸들러 메소드 호출 시 값을 넣어주는 어노테이션
+    * name 속성과 매개변수명이 다른 경우 @RequestParam("name")으로 작성하며
+    * 별도의 속성이 필요 없을 경우 어노테이션 생략도 가능하다.
+    * */
+    @PostMapping("/modify")
+    public String modifyMenu(
+            @RequestParam(value="name", defaultValue = "기본메뉴명") String modifyName,
+            @RequestParam(defaultValue = "0") Integer price,
+            @RequestParam(required = false) Integer categoryCode,
+            Model model
+    ) {
+        String message = modifyName + " 메뉴의 가격을 " + price + "원으로 " +
+                categoryCode + "번 카테고리로 변경하였습니다.";
+        model.addAttribute("message", message);
+        return "first/messagePrinter";
+    }
 
-
-
+    @GetMapping("/search")
+    public void search() {}
 }
