@@ -12,4 +12,6 @@ public class FirstController {
     @GetMapping("/regist")
     public void regist(){}
 
+    
+
 }
