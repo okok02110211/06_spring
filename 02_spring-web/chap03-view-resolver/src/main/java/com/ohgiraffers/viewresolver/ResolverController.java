@@ -3,6 +3,7 @@ package com.ohgiraffers.viewresolver;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.servlet.ModelAndView;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
 @Controller
@@ -32,5 +33,17 @@ public class ResolverController {
         rttr.addFlashAttribute("flashMessage", "리다이렉트 attr 사용");
         return "redirect:/";
     }
+
+    @GetMapping("/model-and-view")
+    public ModelAndView modelAndView(ModelAndView mv) {
+
+        // Model 객체에 attribute 저장
+        mv.addObject("forwardMessage", "ModelAndView를 이용");
+        // View 객체에 논리적 뷰 이름 설정
+        mv.setViewName("result");
+
+        return mv;
+    }
+
 
 }
