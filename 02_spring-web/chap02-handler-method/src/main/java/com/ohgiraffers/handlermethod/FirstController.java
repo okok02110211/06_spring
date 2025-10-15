@@ -3,10 +3,7 @@ package com.ohgiraffers.handlermethod;
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.*;
 import org.springframework.web.context.request.WebRequest;
 
 @Controller
@@ -54,4 +51,24 @@ public class FirstController {
 
     @GetMapping("/search")
     public void search() {}
+
+    /* 3. @ModelAttribute */
+    @PostMapping("/search")
+    public String searchMenu(@ModelAttribute MenuDTO menuDTO) {
+        System.out.println(menuDTO.getName());
+        System.out.println(menuDTO.getPrice());
+        System.out.println(menuDTO.getCategoryCode());
+        return "first/searchResult";
+    }
+
+
+
+
+
+
+
+
+
+
+
 }
