@@ -64,7 +64,8 @@ public class FirstController {
         return "first/searchResult";
     }
 
-
+    @GetMapping("/login")
+    public void login() {}
 
 
 
