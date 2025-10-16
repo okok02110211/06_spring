@@ -24,12 +24,14 @@ public class ExceptionHandlerController {
 
     @ExceptionHandler(NullPointerException.class)
     public String nullPointerExceptionHandler(NullPointerException e) {
+        System.out.println("지역 범위의 ExceptionHandler");
         System.out.println(e.getMessage());
         return "error/nullPointer";
     }
 
     @ExceptionHandler(MemberRegistException.class)
     public String userExceptionHandler(MemberRegistException e, Model model) {
+        System.out.println("지역 범위의 ExceptionHandler");
         System.out.println(e.getMessage());
         model.addAttribute("exception", e);
         return "error/memberRegist";
