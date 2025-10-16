@@ -1,0 +1,33 @@
+package com.ohgiraffers.interceptor;
+
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+import org.springframework.stereotype.Component;
+import org.springframework.web.servlet.HandlerInterceptor;
+import org.springframework.web.servlet.ModelAndView;
+
+@Component
+public class StopwatchInterceptor implements HandlerInterceptor {
+
+    /* 전처리 메소드 */
+    @Override
+    public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler) throws Exception {
+        long startTime = System.currentTimeMillis();
+        request.setAttribute("startTime", startTime);
+        return true;    // 컨트롤러 핸들러 메소드 호출로 이어짐, false이면 호출하지 않음
+    }
+
+    /* 후처리 메소드 */
+    @Override
+    public void postHandle(HttpServletRequest request, HttpServletResponse response, Object handler, ModelAndView modelAndView) throws Exception {
+        long endTime = System.currentTimeMillis();
+        long startTime = (long)request.getAttribute("startTime");
+        /* 후처리 메소드에서는 modelAndView 객체를 가공할 수 있다. */
+        modelAndView.addObject("interval", endTime - startTime);
+    }
+
+    @Override
+    public void afterCompletion(HttpServletRequest request, HttpServletResponse response, Object handler, Exception ex) throws Exception {
+        HandlerInterceptor.super.afterCompletion(request, response, handler, ex);
+    }
+}
